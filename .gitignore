@@ -1,0 +1,6 @@
+uploaded_pdfs/
+chat_sessions/
+tmp/
+__pycache__/
+*.pyc
+.env
